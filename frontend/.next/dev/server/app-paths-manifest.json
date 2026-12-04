@@ -1,5 +1,6 @@
 {
   "/login/page": "app/login/page.js",
+  "/my-profile/page": "app/my-profile/page.js",
   "/page": "app/page.js",
   "/products/[id]/page": "app/products/[id]/page.js",
   "/products/page": "app/products/page.js"

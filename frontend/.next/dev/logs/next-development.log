@@ -137,3 +137,43 @@
 {"timestamp":"00:45:09.392","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
 {"timestamp":"00:46:40.961","source":"Server","level":"LOG","message":"✓ Compiled in 36ms"}
 {"timestamp":"00:46:51.073","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:55:28.079","source":"Server","level":"LOG","message":"✓ Compiled in 50ms"}
+{"timestamp":"00:55:36.381","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:56:11.809","source":"Server","level":"LOG","message":"✓ Compiled in 30ms"}
+{"timestamp":"00:56:11.840","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:11.841","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:11.877","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:11.879","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:12.127","source":"Browser","level":"ERROR","message":"Uncaught Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:12.127","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/my-profile/page\\\"\\u001b[39m\""}
+{"timestamp":"00:56:14.983","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:56:16.060","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.061","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.075","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.076","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.088","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.088","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.101","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.102","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.114","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.114","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.126","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.126","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.139","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.140","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.152","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.152","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.165","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.166","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.179","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.179","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.191","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.191","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.202","source":"Browser","level":"ERROR","message":"Failed to fetch RSC payload for http://localhost:3000/my-profile. Falling back to browser navigation. TypeError: Failed to fetch"}
+{"timestamp":"00:56:16.202","source":"Server","level":"ERROR","message":"[browser] \"Failed to fetch RSC payload for http://localhost:3000/my-profile. Falling back to browser navigation.\" \"\\u001b[31mTypeError: Failed to fetch\\u001b[39m\""}
+{"timestamp":"00:56:16.219","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.221","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.258","source":"Browser","level":"ERROR","message":"Uncaught Error: The default export is not a React Component in \"/my-profile/page\""}
+{"timestamp":"00:56:16.258","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/my-profile/page\\\"\\u001b[39m\""}
+{"timestamp":"00:56:19.205","source":"Server","level":"LOG","message":"✓ Compiled in 27ms"}
+{"timestamp":"00:56:19.344","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
