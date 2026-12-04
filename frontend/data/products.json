@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "UV400 Aviator Sunglasses",
+    "brand": "SunShade",
+    "price": 25,
+    "rating": 4.8,
+    "stock": 14,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80",
+    "description": "Polarized UV400 protection lenses with lightweight metal frames designed for bright summer days."
+  },
+  {
+    "id": 2,
+    "name": "SPF 50+ Hydrating Sunscreen Gel",
+    "brand": "AquaGlow",
+    "price": 18,
+    "rating": 4.9,
+    "stock": 22,
+    "category": "Skincare",
+    "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&q=80",
+    "description": "Non-greasy, water-resistant broad-spectrum sunscreen enriched with hyaluronic acid and aloe."
+  },
+  {
+    "id": 3,
+    "name": "Breathable Linen Resort Shirt",
+    "brand": "BreezeWear",
+    "price": 34,
+    "rating": 4.6,
+    "stock": 9,
+    "category": "Apparel",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80",
+    "description": "100% pure organic linen shirt crafted for maximum airflow and relaxed coastal comfort."
+  },
+  {
+    "id": 4,
+    "name": "Woven Straw Wide-Brim Sun Hat",
+    "brand": "Solstice",
+    "price": 22,
+    "rating": 4.7,
+    "stock": 15,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=600&q=80",
+    "description": "Hand-woven straw hat offering wide shade coverage for beach trips and outdoor picnics."
+  },
+  {
+    "id": 5,
+    "name": "Insulated Stainless Water Flask",
+    "brand": "HydroChill",
+    "price": 20,
+    "rating": 4.8,
+    "stock": 30,
+    "category": "Beach Gear",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&q=80",
+    "description": "Double-wall vacuum insulated 750ml bottle that keeps drinks ice-cold for up to 24 hours."
+  },
+  {
+    "id": 6,
+    "name": "Quick-Dry Microfiber Beach Towel",
+    "brand": "CoastLine",
+    "price": 19,
+    "rating": 4.5,
+    "stock": 18,
+    "category": "Beach Gear",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80",
+    "description": "Sand-resistant, ultra-absorbent oversized beach towel that folds compactly into any tote."
+  }
+]
