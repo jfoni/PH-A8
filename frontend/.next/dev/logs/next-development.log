@@ -47,3 +47,80 @@
 {"timestamp":"00:22:43.563","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/products/page\\\"\\u001b[39m\""}
 {"timestamp":"00:23:48.145","source":"Server","level":"LOG","message":"✓ Compiled in 62ms"}
 {"timestamp":"00:23:48.855","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:25:26.477","source":"Server","level":"LOG","message":"✓ Compiled in 42ms"}
+{"timestamp":"00:27:04.811","source":"Server","level":"LOG","message":"✓ Compiled in 43ms"}
+{"timestamp":"00:27:09.780","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:27:16.799","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.800","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.817","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.818","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.834","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.835","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.851","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.852","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.867","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.868","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.883","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.884","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.900","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.901","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.919","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.920","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.942","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.943","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.957","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.958","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.973","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.974","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:16.983","source":"Browser","level":"ERROR","message":"Failed to fetch RSC payload for http://localhost:3000/login. Falling back to browser navigation. TypeError: Failed to fetch"}
+{"timestamp":"00:27:16.983","source":"Server","level":"ERROR","message":"[browser] \"Failed to fetch RSC payload for http://localhost:3000/login. Falling back to browser navigation.\" \"\\u001b[31mTypeError: Failed to fetch\\u001b[39m\""}
+{"timestamp":"00:27:17.003","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:17.005","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:17.265","source":"Browser","level":"ERROR","message":"Uncaught Error: The default export is not a React Component in \"/login/page\""}
+{"timestamp":"00:27:17.266","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/login/page\\\"\\u001b[39m\""}
+{"timestamp":"00:27:19.357","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:29:54.728","source":"Server","level":"LOG","message":"✓ Compiled in 53ms"}
+{"timestamp":"00:30:27.174","source":"Server","level":"LOG","message":"✓ Compiled in 36ms"}
+{"timestamp":"00:30:43.878","source":"Server","level":"LOG","message":"✓ Compiled in 47ms"}
+{"timestamp":"00:30:54.459","source":"Server","level":"LOG","message":"✓ Compiled in 17ms"}
+{"timestamp":"00:31:00.545","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:32:52.777","source":"Server","level":"LOG","message":"✓ Compiled in 17ms"}
+{"timestamp":"00:34:16.829","source":"Server","level":"LOG","message":"✓ Compiled in 17ms"}
+{"timestamp":"00:34:25.428","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:35:49.762","source":"Server","level":"LOG","message":"✓ Compiled in 17ms"}
+{"timestamp":"00:36:19.496","source":"Server","level":"LOG","message":"✓ Compiled in 16ms"}
+{"timestamp":"00:37:20.627","source":"Server","level":"LOG","message":"✓ Compiled in 16ms"}
+{"timestamp":"00:38:16.036","source":"Browser","level":"ERROR","message":"./frontend/data/products.json:133:1\nError: Unable to make a module from invalid JSON\n  131 |     \"description\": \"Fast-absorbing body gel that cools and rehydrates warm skin after sun.\",\n  132 |     \"image\": \"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fi...\n> 133 | ]\n      | ^\n\nexpected `,` or `}` at line 133 column 1 "}
+{"timestamp":"00:38:16.036","source":"Server","level":"ERROR","message":"[browser] \"./frontend/data/products.json:133:1\\nError: Unable to make a module from invalid JSON\\n  131 |     \\\"description\\\": \\\"Fast-absorbing body gel that cools and rehydrates warm skin after sun.\\\",\\n  132 |     \\\"image\\\": \\\"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fi...\\n> 133 | ]\\n      | ^\\n\\nexpected `,` or `}` at line 133 column 1\" \"\""}
+{"timestamp":"00:38:16.080","source":"Browser","level":"ERROR","message":"./frontend/data/products.json:133:1\nError: Unable to make a module from invalid JSON\n  131 |     \"description\": \"Fast-absorbing body gel that cools and rehydrates warm skin after sun.\",\n  132 |     \"image\": \"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fi...\n> 133 | ]\n      | ^\n\nexpected `,` or `}` at line 133 column 1 "}
+{"timestamp":"00:38:16.080","source":"Server","level":"ERROR","message":"[browser] \"./frontend/data/products.json:133:1\\nError: Unable to make a module from invalid JSON\\n  131 |     \\\"description\\\": \\\"Fast-absorbing body gel that cools and rehydrates warm skin after sun.\\\",\\n  132 |     \\\"image\\\": \\\"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fi...\\n> 133 | ]\\n      | ^\\n\\nexpected `,` or `}` at line 133 column 1\" \"\""}
+{"timestamp":"00:38:28.363","source":"Server","level":"LOG","message":"✓ Compiled in 19ms"}
+{"timestamp":"00:38:45.854","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.855","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.877","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.880","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.897","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.899","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.916","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.917","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.940","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.942","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.966","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.968","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.984","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:45.985","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.002","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.002","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.021","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.022","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.038","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.039","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.060","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.061","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.085","source":"Browser","level":"ERROR","message":"Failed to fetch RSC payload for http://localhost:3000/products/1. Falling back to browser navigation. TypeError: Failed to fetch"}
+{"timestamp":"00:38:46.085","source":"Server","level":"ERROR","message":"[browser] \"Failed to fetch RSC payload for http://localhost:3000/products/1. Falling back to browser navigation.\" \"\\u001b[31mTypeError: Failed to fetch\\u001b[39m\""}
+{"timestamp":"00:38:46.097","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.101","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.440","source":"Browser","level":"ERROR","message":"Uncaught Error: The default export is not a React Component in \"/products/[id]/page\""}
+{"timestamp":"00:38:46.440","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/products/[id]/page\\\"\\u001b[39m\""}
+{"timestamp":"00:38:48.301","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
