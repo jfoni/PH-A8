@@ -9,6 +9,33 @@ export const metadata = {
   description: "Explore and shop curated summer essentials, eyewear, skincare, and beachwear.",
 };
 
+function SunCartLogo() {
+  return (
+    <span className="w-7 h-7 rounded-lg bg-[#484A36] text-[#FAF8F5] flex items-center justify-center shrink-0">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="w-4 h-4"
+      >
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2" />
+        <path d="M12 20v2" />
+        <path d="m4.93 4.93 1.41 1.41" />
+        <path d="m17.66 17.66 1.41 1.41" />
+        <path d="M2 12h2" />
+        <path d="M20 12h2" />
+        <path d="m6.34 17.66-1.41 1.41" />
+        <path d="m19.07 4.93-1.41 1.41" />
+      </svg>
+    </span>
+  );
+}
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" data-theme="light">
@@ -16,8 +43,9 @@ export default function RootLayout({ children }) {
         <header className="sticky top-0 z-50 bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E6DFD5]">
           <div className="navbar max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="navbar-start">
-              <Link href="/" className="text-xl font-bold tracking-tight text-[#484A36]">
-                SunCart
+              <Link href="/" className="flex items-center gap-2.5 text-xl font-bold tracking-tight text-[#484A36]">
+                <SunCartLogo />
+                <span>SunCart</span>
               </Link>
             </div>
             <div className="navbar-center hidden md:flex">
