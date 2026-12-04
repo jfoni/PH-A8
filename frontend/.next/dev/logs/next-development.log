@@ -239,3 +239,9 @@
 {"timestamp":"01:01:56.038","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/register/page\""}
 {"timestamp":"01:01:56.326","source":"Browser","level":"ERROR","message":"Uncaught Error: The default export is not a React Component in \"/register/page\""}
 {"timestamp":"01:01:56.326","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/register/page\\\"\\u001b[39m\""}
+{"timestamp":"01:02:46.645","source":"Server","level":"LOG","message":"✓ Compiled in 50ms"}
+{"timestamp":"01:02:46.806","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"01:03:58.513","source":"Server","level":"LOG","message":"✓ Compiled in 47ms"}
+{"timestamp":"01:04:25.833","source":"Server","level":"LOG","message":"✓ Compiled in 16ms"}
+{"timestamp":"01:07:06.646","source":"Server","level":"LOG","message":"✓ Compiled in 51ms"}
+{"timestamp":"01:07:53.700","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
