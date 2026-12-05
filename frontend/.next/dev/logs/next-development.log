@@ -4,3 +4,5 @@
 {"timestamp":"00:00:00.600","source":"Server","level":"LOG","message":"  ✓ agentFeedback"}
 {"timestamp":"00:00:00.600","source":"Server","level":"LOG","message":""}
 {"timestamp":"00:00:02.831","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:05:42.239","source":"Server","level":"LOG","message":"✓ Compiled in 33ms"}
+{"timestamp":"00:07:58.956","source":"Server","level":"LOG","message":"✓ Compiled in 18ms"}

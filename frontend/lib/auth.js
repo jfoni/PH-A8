@@ -40,6 +40,11 @@ export const auth = betterAuth({
 
   secret,
 
+  trustedOrigins: [
+    "http://localhost:3000",
+    "https://ph-a8-wfsi.vercel.app",
+  ],
+
   emailAndPassword: {
     enabled: true,
     autoSignIn: true,
