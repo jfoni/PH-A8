@@ -1,55 +1,111 @@
 "use client";
 
-import { useState } from "react";
+import { useState, Suspense } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
+import { signIn } from "@/lib/auth-client";
 
-const ACCOUNTS_STORAGE_KEY = "suncart_registered_users";
-const SESSION_STORAGE_KEY = "suncart_active_user";
-
-export default function LoginPage() {
+function LoginContent() {
   const router = useRouter();
+  const searchParams = useSearchParams();
+
+  const requestedRedirect = searchParams.get("redirect");
+
+  const redirectTo =
+    requestedRedirect &&
+    requestedRedirect.startsWith("/") &&
+    !requestedRedirect.startsWith("//")
+      ? requestedRedirect
+      : "/";
+
   const [credentials, setCredentials] = useState({
     email: "",
     password: "",
   });
+
   const [showPassword, setShowPassword] = useState(false);
   const [status, setStatus] = useState("");
+  const [loading, setLoading] = useState(false);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
+
     if (status) setStatus("");
-    setCredentials((prev) => ({ ...prev, [name]: value }));
+
+    setCredentials((prev) => ({
+      ...prev,
+      [name]: value,
+    }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    const normalizedEmail = credentials.email.trim().toLowerCase();
+
+    setStatus("");
+
+    const email = credentials.email.trim().toLowerCase();
+    const password = credentials.password;
+
+    if (!email || !password) {
+      setStatus("Please enter your email and password.");
+      return;
+    }
+
+    setLoading(true);
 
     try {
-      const rawUsers = localStorage.getItem(ACCOUNTS_STORAGE_KEY);
-      const users = rawUsers ? JSON.parse(rawUsers) : [];
-      const matchedUser = users.find(
-        (user) => user.email.toLowerCase() === normalizedEmail
-      );
+      const { data, error } = await signIn.email({
+        email,
+        password,
+        callbackURL: redirectTo,
+      });
 
-      if (!matchedUser) {
-        setStatus("No account found. Create an account first.");
+      if (error) {
+        setStatus(
+          error.message || "Invalid email or password. Please register first."
+        );
         return;
       }
 
-      if (matchedUser.password !== credentials.password) {
-        setStatus("Incorrect password.");
+      if (!data) {
+        setStatus("Login failed. Please check your credentials.");
         return;
       }
 
-      localStorage.setItem(
-        SESSION_STORAGE_KEY,
-        JSON.stringify({ name: matchedUser.name, email: matchedUser.email })
+      router.replace(redirectTo);
+      router.refresh();
+    } catch (error) {
+      console.error("Login error:", error);
+      setStatus(
+        error?.message || "Something went wrong. Please try again."
       );
-      router.push("/home");
-    } catch {
-      setStatus("Could not sign in.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleGoogleLogin = async () => {
+    setStatus("");
+    setLoading(true);
+
+    try {
+      const { error } = await signIn.social({
+        provider: "google",
+        callbackURL: redirectTo,
+      });
+
+      if (error) {
+        setStatus(
+          error.message || "Google sign-in failed."
+        );
+        setLoading(false);
+      }
+    } catch (error) {
+      console.error("Google login error:", error);
+      setStatus(
+        error?.message || "Google sign-in is currently unavailable."
+      );
+      setLoading(false);
     }
   };
 
@@ -61,9 +117,11 @@ export default function LoginPage() {
             <p className="text-sm font-semibold uppercase tracking-widest text-[#FAF8F5]/80">
               SunCart
             </p>
+
             <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight leading-tight">
               Welcome back.
             </h2>
+
             <p className="text-base sm:text-lg text-[#FAF8F5]/80 leading-relaxed max-w-xs">
               Sign in to continue to your store.
             </p>
@@ -90,6 +148,7 @@ export default function LoginPage() {
               >
                 Email
               </label>
+
               <input
                 id="email"
                 name="email"
@@ -98,6 +157,7 @@ export default function LoginPage() {
                 value={credentials.email}
                 onChange={handleChange}
                 placeholder="you@example.com"
+                autoComplete="email"
                 className="w-full rounded-2xl bg-[#FAF8F5] border border-[#484A36]/20 px-4 py-3.5 text-base sm:text-lg text-[#2D2E25] placeholder:text-[#54626F]/70 focus:outline-none focus:border-[#484A36]"
               />
             </div>
@@ -110,6 +170,7 @@ export default function LoginPage() {
                 >
                   Password
                 </label>
+
                 <button
                   type="button"
                   onClick={() => setShowPassword((prev) => !prev)}
@@ -118,6 +179,7 @@ export default function LoginPage() {
                   {showPassword ? "Hide" : "Show"}
                 </button>
               </div>
+
               <input
                 id="password"
                 name="password"
@@ -126,35 +188,66 @@ export default function LoginPage() {
                 value={credentials.password}
                 onChange={handleChange}
                 placeholder="Enter password"
+                autoComplete="current-password"
                 className="w-full rounded-2xl bg-[#FAF8F5] border border-[#484A36]/20 px-4 py-3.5 text-base sm:text-lg text-[#2D2E25] placeholder:text-[#54626F]/70 focus:outline-none focus:border-[#484A36]"
               />
             </div>
 
             {status && (
-              <p className="rounded-2xl px-4 py-3 text-base font-medium bg-[#FAF8F5] text-[#2D2E25] border border-[#484A36]/30">
+              <p
+                role="alert"
+                className="rounded-2xl px-4 py-3 text-base font-medium bg-[#FAF8F5] text-[#2D2E25] border border-red-400"
+              >
                 {status}
               </p>
             )}
 
             <button
               type="submit"
-              className="w-full bg-[#484A36] text-[#FAF8F5] text-base sm:text-lg font-medium py-4 rounded-2xl hover:bg-[#383a2a] transition-colors cursor-pointer"
+              disabled={loading}
+              className="w-full bg-[#484A36] text-[#FAF8F5] text-base sm:text-lg font-medium py-4 rounded-2xl hover:bg-[#383a2a] transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
             >
-              Sign In
+              {loading ? "Signing in..." : "Login"}
             </button>
           </form>
 
+          <div className="mt-5">
+            <button
+              type="button"
+              onClick={handleGoogleLogin}
+              disabled={loading}
+              className="w-full bg-[#FAF8F5] text-[#2D2E25] border border-[#484A36]/25 text-base font-medium py-3.5 rounded-2xl hover:border-[#484A36] transition-colors cursor-pointer disabled:opacity-60"
+            >
+              Continue with Google
+            </button>
+          </div>
+
           <div className="mt-7 pt-5 border-t border-[#484A36]/15 flex items-center justify-between text-base text-[#54626F]">
             <span>New here?</span>
+
             <Link
               href="/register"
               className="font-semibold text-[#2D2E25] hover:text-[#484A36] transition-colors"
             >
-              Create Account
+              Register
             </Link>
           </div>
         </div>
       </div>
     </main>
+  );
+}
+
+export default function LoginPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="min-h-screen flex items-center justify-center bg-[#FAF8F5] text-[#484A36]">
+          Loading...
+        </div>
+      }
+    >
+      <LoginContent />
+    </Suspense>
   );
 }

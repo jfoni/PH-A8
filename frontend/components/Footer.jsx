@@ -66,7 +66,7 @@ export default function Footer() {
             </a>
           </div>
           <p className="text-xs text-[#54626F] mt-6">
-            &copy; {new Date().getFullYear()} SunCart Inc. All rights reserved.
+            &copy; 2026 SunCart Inc. All rights reserved.
           </p>
         </div>
       </div>

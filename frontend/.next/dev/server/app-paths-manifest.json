@@ -1,7 +1,7 @@
 {
+  "/api/auth/[...all]/route": "app/api/auth/[...all]/route.js",
   "/login/page": "app/login/page.js",
   "/my-profile/page": "app/my-profile/page.js",
-  "/my-profile/update/page": "app/my-profile/update/page.js",
   "/page": "app/page.js",
   "/products/[id]/page": "app/products/[id]/page.js",
   "/products/page": "app/products/page.js",

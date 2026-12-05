@@ -6,6 +6,7 @@
     "category": "Sun Protection",
     "price": 24,
     "rating": 4.9,
+    "stock": 12,
     "popular": true,
     "description": "Lightweight, non-greasy daily sun shield with a soft natural finish.",
     "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
@@ -17,6 +18,7 @@
     "category": "Hydration",
     "price": 19,
     "rating": 4.8,
+    "stock": 15,
     "popular": true,
     "description": "Cooling facial mist to calm sun-warmed skin and refresh mid-day.",
     "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80"
@@ -28,6 +30,7 @@
     "category": "Eyewear",
     "price": 38,
     "rating": 4.7,
+    "stock": 8,
     "popular": true,
     "description": "Classic frames with anti-glare polarized lenses for bright outdoor days.",
     "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80"
@@ -39,6 +42,7 @@
     "category": "Sun Protection",
     "price": 26,
     "rating": 4.9,
+    "stock": 10,
     "popular": true,
     "description": "Fluid mineral sunscreen that evens skin tone without heavy white cast.",
     "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=80"
@@ -50,6 +54,7 @@
     "category": "Post-Sun Care",
     "price": 28,
     "rating": 4.8,
+    "stock": 9,
     "popular": true,
     "description": "Replenishes moisture and strengthens skin barrier after outdoor exposure.",
     "image": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=800&q=80"
@@ -61,6 +66,7 @@
     "category": "Sun Protection",
     "price": 18,
     "rating": 4.7,
+    "stock": 14,
     "popular": true,
     "description": "Mess-free solid sunscreen stick ideal for quick reapplication on the go.",
     "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80"
@@ -72,6 +78,7 @@
     "category": "Accessories",
     "price": 22,
     "rating": 4.6,
+    "stock": 11,
     "popular": false,
     "description": "Packable, airy summer hat crafted for comfortable shade on walks.",
     "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=800&q=80"
@@ -83,6 +90,7 @@
     "category": "Post-Sun Care",
     "price": 21,
     "rating": 4.8,
+    "stock": 7,
     "popular": false,
     "description": "Overnight cooling gel mask to comfort dry, sun-stressed skin.",
     "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80"
@@ -94,6 +102,7 @@
     "category": "Sun Protection",
     "price": 12,
     "rating": 4.7,
+    "stock": 20,
     "popular": false,
     "description": "Nourishing lip shield that prevents dryness under harsh sun and wind.",
     "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=800&q=80"
@@ -105,6 +114,7 @@
     "category": "Accessories",
     "price": 32,
     "rating": 4.6,
+    "stock": 6,
     "popular": false,
     "description": "Spacious everyday bag designed to carry SPF, water bottles, and shades.",
     "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80"
@@ -116,6 +126,7 @@
     "category": "Sun Protection",
     "price": 25,
     "rating": 4.9,
+    "stock": 13,
     "popular": false,
     "description": "Weightless serum sunscreen with niacinamide to balance oil and shine.",
     "image": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=80"
@@ -127,6 +138,7 @@
     "category": "Post-Sun Care",
     "price": 23,
     "rating": 4.7,
+    "stock": 10,
     "popular": false,
     "description": "Fast-absorbing body gel that cools and rehydrates warm skin after sun.",
     "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
